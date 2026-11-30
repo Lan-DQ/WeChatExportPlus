@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "example.list-tools",
+        "name": "名单去重",
+        "version": "1.0.0",
+        "publisher": "插件示例",
+        "description": "整理名单，删除空行和重复项。",
+        "actions": [
+          {
+            "id": "clean",
+            "title": "清理并去重",
+            "steps": [
+              {
+                "op": "trim-lines"
+              },
+              {
+                "op": "drop-empty"
+              },
+              {
+                "op": "deduplicate"
+              }
+            ]
+          }
+        ]
+      },
+      "tag": "plugins-list-tools-v1.0.0",
+      "asset": "list-tools-1.0.0.zip",
+      "sha256": "d1757ecfbc9744ad02096b974d762646591c3f47f80e3d45af11ffd8b196ac80"
+    }
+  ]
+}
