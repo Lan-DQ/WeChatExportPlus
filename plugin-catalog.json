@@ -30,6 +30,21 @@
       "tag": "plugins-list-tools-v1.0.0",
       "asset": "list-tools-1.0.0.zip",
       "sha256": "d1757ecfbc9744ad02096b974d762646591c3f47f80e3d45af11ffd8b196ac80"
+    },
+    {
+      "manifest": {
+        "schema": 2,
+        "id": "chatfolio.update-repair",
+        "name": "更新修复",
+        "version": "1.0.0",
+        "publisher": "Chatfolio",
+        "description": "修复 v3.2.9 无法更新的问题。只替换更新组件，保留原程序、日程、设置和插件。",
+        "kind": "desktop-tool",
+        "sha256": "7a81640e325e66881de4e03fa020f12c4217fb515800b6ade4c7f0671ae075ed"
+      },
+      "tag": "plugins-update-repair-v1.0.0",
+      "asset": "Chatfolio-Update-Repair-v1.0.0.exe",
+      "sha256": "7a81640e325e66881de4e03fa020f12c4217fb515800b6ade4c7f0671ae075ed"
     }
   ]
 }
